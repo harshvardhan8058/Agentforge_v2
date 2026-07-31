@@ -29,3 +29,7 @@ htmlcov/
 
 # OS / editor
 .DS_Store
+
+# Local manual-testing scratch files
+rag-test.txt
+sse-request.json
